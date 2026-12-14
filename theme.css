@@ -433,9 +433,7 @@ li:not([data-task="x"], [data-task="X"], [data-task=" "]) > p > input[type="chec
         
         /* Allows icons to remain scaled correctly within the checkbox when using a border */
         width: -webkit-fill-available;
-        width: fill-available; /* Fallback for Safari */
         height: -webkit-fill-available;
-        height: fill-available; /* Fallback for Safari */
     }
 }
 
